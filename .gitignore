@@ -1,0 +1,14 @@
+# Blender 자동 백업 파일
+*.blend1
+*.blend2
+*.blend@
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/
